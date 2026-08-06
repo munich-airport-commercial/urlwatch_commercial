@@ -148,6 +148,13 @@ filter:
         pattern: '\\"'
         repl: '"'
 ---
+# Braze Release Notes
+name: "Braze Release Notes"
+url: "https://www.braze.com/docs/releases/home"
+filter:
+   - element-by-id: article-main
+   - html2text
+---
 #########
 ## SW der Reisestelle
 ##########
