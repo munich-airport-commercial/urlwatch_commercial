@@ -152,8 +152,15 @@ filter:
 name: "Braze Release Notes"
 url: "https://www.braze.com/docs/releases/home"
 filter:
-   - element-by-id: article-main
-   - html2text
+   - css:
+       selector: div#article-main
+       exclude: div.copy-for-llm-page-header
+   - html2text:
+      method: pyhtml2text
+      inline_links: true
+      ignore_linke: false
+      ignore_images: true
+      body_width: 0
 ---
 #########
 ## SW der Reisestelle
