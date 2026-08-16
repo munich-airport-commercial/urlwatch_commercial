@@ -31,11 +31,11 @@ jobs:
         uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - name: Cache pip
-        uses: actions/cache@v6
-        with:
-          path: ${{ env.pythonLocation }}
-          key: ${{ env.pythonLocation }}-${{ runner.os }}-pip-${{ hashFiles('requirements.txt') }}
+      #- name: Cache pip
+      #  uses: actions/cache@v6
+      #  with:
+      #    path: ${{ env.pythonLocation }}
+      #    key: ${{ env.pythonLocation }}-${{ runner.os }}-pip-${{ hashFiles('requirements.txt') }}
       - name: Repair pip
         run: |
           python -m ensurepip --upgrade
