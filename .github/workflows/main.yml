@@ -34,8 +34,8 @@ jobs:
       - name: Cache pip
         uses: actions/cache@v6
         with:
-          path: ${{ env.pythonLocation }}
-          key: ${{ env.pythonLocation }}-${{ runner.os }}-pip-${{ hashFiles('requirements.txt') }}
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-pip-${{ hashFiles('requirements.txt') }}
       #- name: Repair pip
       #  run: |
       #    python -m ensurepip --upgrade
