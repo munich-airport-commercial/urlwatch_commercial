@@ -10,7 +10,7 @@ job_defaults:
 report:
   email:
     enabled: true
-    from: 'it-commercial@munich-airport.de'
+    from: 'it-commercial@no-reply.munich-airport.de'
     html: false
     method: smtp
     sendmail:
