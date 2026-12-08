@@ -126,11 +126,6 @@ name: "AWS suppression list sicherheitsparken"
 command: "chmod a+x ./bin/ses_suppression_check.sh && \
           ./bin/ses_suppression_check.sh -e sicherheitsparken@munich-airport.de"
 ---
-# AWS suppresion list Customer one time (AeroParker)
-name: "AWS suppression list sicherheitsparken"
-command: "chmod a+x ./bin/ses_suppression_check.sh && \
-          ./bin/ses_suppression_check.sh -e assistenz.vorstand@ars-altmann.de"
----
 # POI Hub Moderation scheduling - geplante Veröffentlichung 
 name: "POI Hub Moderation scheduling - geplante Veröffentlichung"
 url: "https://poi-hub.munich-airport.de/api/schedule/run?token=cockpit_token"
